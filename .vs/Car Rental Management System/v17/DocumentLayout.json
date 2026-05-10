@@ -1,0 +1,281 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual comm\\Car Rental Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\configurations\\carconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\configurations\\carconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\configurations\\imageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\configurations\\imageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\models\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\models\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\migrations\\20250928213157_intial_migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\migrations\\20250928213157_intial_migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\configurations\\rentalconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\configurations\\rentalconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|d:\\visual comm\\car rental management system\\car rental management system\\car rental management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FDEA312B-CB7B-48AB-8550-B6C89A5E1842}|Car Rental Management System\\Car Rental Management System.csproj|solutionrelative:car rental management system\\car rental management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250928213157_intial_migration.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Migrations\\20250928213157_intial_migration.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Migrations\\20250928213157_intial_migration.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Migrations\\20250928213157_intial_migration.cs",
+              "RelativeToolTip": "Car Rental Management System\\Migrations\\20250928213157_intial_migration.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:31:57.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImageConfiguration.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\ImageConfiguration.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Configurations\\ImageConfiguration.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\ImageConfiguration.cs",
+              "RelativeToolTip": "Car Rental Management System\\Configurations\\ImageConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T20:44:20.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RentalConfiguration.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\RentalConfiguration.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Configurations\\RentalConfiguration.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\RentalConfiguration.cs",
+              "RelativeToolTip": "Car Rental Management System\\Configurations\\RentalConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T20:40:28.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "Car Rental Management System\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T20:35:58.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarConfiguration.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\CarConfiguration.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Configurations\\CarConfiguration.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\CarConfiguration.cs",
+              "RelativeToolTip": "Car Rental Management System\\Configurations\\CarConfiguration.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T20:29:58.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Car Rental Management System\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T20:17:16.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Program.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Program.cs",
+              "RelativeToolTip": "Car Rental Management System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:02:42.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\appsettings.json",
+              "RelativeDocumentMoniker": "Car Rental Management System\\appsettings.json",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\appsettings.json",
+              "RelativeToolTip": "Car Rental Management System\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T17:02:12.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Image.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\Image.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Models\\Image.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\Image.cs",
+              "RelativeToolTip": "Car Rental Management System\\Models\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:03:29.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Car Rental Management System.csproj",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Car Rental Management System.csproj",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Car Rental Management System.csproj",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Car Rental Management System.csproj",
+              "RelativeToolTip": "Car Rental Management System\\Car Rental Management System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T11:03:29.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\AppDbContext.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\AppDbContext.cs",
+              "RelativeToolTip": "Car Rental Management System\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:03:29.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Models\\Category.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\Category.cs",
+              "RelativeToolTip": "Car Rental Management System\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:03:29.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Rental.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\Rental.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Models\\Rental.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\Rental.cs",
+              "RelativeToolTip": "Car Rental Management System\\Models\\Rental.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:03:28.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Models\\User.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\User.cs",
+              "RelativeToolTip": "Car Rental Management System\\Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:03:28.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Car Rental Management System\\Models\\Car.cs",
+              "ToolTip": "D:\\visual comm\\Car Rental Management System\\Car Rental Management System\\Models\\Car.cs",
+              "RelativeToolTip": "Car Rental Management System\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T11:03:25.671Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
